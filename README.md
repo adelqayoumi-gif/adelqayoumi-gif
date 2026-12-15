@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi there, I'm M. Adel 👋
 
-<!--
-**adelqayoumi-gif/adelqayoumi-gif** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineering student focused on practical software development, database troubleshooting, and security auditing.
 
-Here are some ideas to get you started:
+### 🛠️ Core Stack & Skills
+- **Languages:** Python, C#, PHP, SQL, HTML, CSS
+- **Tools & Environments:** Git, Linux / Kali Linux, VS Code, Unity
+- **Focus Areas:** Debugging, Database Administration, Web & Security Assessment
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💼 Freelance & Collaboration
+- Active on **LaborX** and **Dework** for freelance development, debugging, and database tasks.
+- Open to remote software, database, and technical problem-solving work.
+
+### 📫 Connect
+- **GitHub:** [adelqayoumi-gif](https://github.com/adelqayoumi-gif)
